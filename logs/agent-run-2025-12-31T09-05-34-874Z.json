@@ -1,0 +1,12 @@
+{
+  "prompt": "apply AI/ML jobs at atesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "click",
+        "selector": "a[href*='AI/ML']"
+      }
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "prompt": "book a room tonight at All Seasons Bourne",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.accorhotels.com/gb/hotel-6627-all-seasons-bourne/index.shtml"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please select the appropriate booking option"
+      }
+    ]
+  }
+}

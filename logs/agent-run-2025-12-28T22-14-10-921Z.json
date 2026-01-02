@@ -1,0 +1,12 @@
+{
+  "prompt": "take me to honda website",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.honda.com"
+      }
+    ]
+  }
+}

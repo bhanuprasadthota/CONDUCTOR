@@ -1,0 +1,16 @@
+{
+  "prompt": "2 guests and a 1 king size bed room",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://seaportresort.com/"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please select 2 guests and a 1 king size bed room"
+      }
+    ]
+  }
+}

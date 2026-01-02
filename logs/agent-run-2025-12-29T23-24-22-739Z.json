@@ -1,0 +1,12 @@
+{
+  "prompt": "2 guests and 1 King size bed room",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "awaitHuman",
+        "reason": "Please select 2 guests and 1 King size bed room"
+      }
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "prompt": "go ahed",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "go ahed"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "go ahed"
+      }
+    ]
+  }
+}

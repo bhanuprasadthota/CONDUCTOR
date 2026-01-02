@@ -1,0 +1,36 @@
+{
+  "prompt": "book a room for jan 1 st at all seasons Bourne MA for 2 people 2 ling size rooms",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.allseasons.com"
+      },
+      {
+        "action": "type",
+        "selector": "#search-bar",
+        "text": "Bourne MA"
+      },
+      {
+        "action": "type",
+        "selector": "#check-in-date",
+        "text": "01/01/2001"
+      },
+      {
+        "action": "type",
+        "selector": "#number-of-guests",
+        "text": "2"
+      },
+      {
+        "action": "type",
+        "selector": "#number-of-rooms",
+        "text": "2"
+      },
+      {
+        "action": "click",
+        "selector": "#search-button"
+      }
+    ]
+  }
+}

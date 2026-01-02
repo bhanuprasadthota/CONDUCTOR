@@ -1,0 +1,16 @@
+{
+  "prompt": "okay take me to tesla website",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://seaportresort.com/"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please take me to the Tesla website"
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "prompt": "Apply AI/ML jobs at Tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "tool",
+        "name": "vision-omni",
+        "goal": "Apply AI/ML jobs at Tesla"
+      }
+    ]
+  }
+}

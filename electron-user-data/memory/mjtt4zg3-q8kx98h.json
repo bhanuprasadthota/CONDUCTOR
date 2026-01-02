@@ -1,0 +1,29 @@
+{
+  "id": "mjtt4zg3-q8kx98h",
+  "title": "agent-run:2025-12-31T09:22:15.027Z",
+  "text": "Prompt: Apply AI/ML jobs in tesla",
+  "tags": [
+    "agent",
+    "run"
+  ],
+  "sensitive": false,
+  "createdAt": "2025-12-31T09:22:15.027Z",
+  "updatedAt": "2025-12-31T09:22:15.027Z",
+  "data": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "click",
+        "selector": "a[href*='AI-ML']"
+      }
+    ]
+  }
+}

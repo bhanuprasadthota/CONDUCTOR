@@ -1,0 +1,12 @@
+{
+  "prompt": "yes 3 guests and king size bed room",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "awaitHuman",
+        "reason": "Search for 'king size bed room for 3 guests' and select a suitable option"
+      }
+    ]
+  }
+}

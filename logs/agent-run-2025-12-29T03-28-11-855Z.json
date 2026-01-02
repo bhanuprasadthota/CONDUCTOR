@@ -1,0 +1,16 @@
+{
+  "prompt": "book a room tonight at seaport fairhaven",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com/search?q=book+a+room+tonight+at+seaport+fairhaven"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please select the appropriate search result"
+      }
+    ]
+  }
+}

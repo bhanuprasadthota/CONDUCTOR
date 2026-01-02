@@ -1,0 +1,13 @@
+{
+  "prompt": "apply for AI/ML jobs at tesla",
+  "result": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers",
+        "reason": "replacing-planner-vision-with-navigate"
+      }
+    ]
+  }
+}

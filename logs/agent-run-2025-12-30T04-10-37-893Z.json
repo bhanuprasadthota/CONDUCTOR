@@ -1,0 +1,27 @@
+{
+  "prompt": "search for ai ml jobs",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com/search?q=ai+ml+jobs"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "search for ai ml jobs"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "search for ai ml jobs"
+      },
+      {
+        "action": "tool",
+        "name": "vision-omni",
+        "goal": "search for ai ml jobs"
+      }
+    ]
+  }
+}

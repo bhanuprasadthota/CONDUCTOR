@@ -1,0 +1,30 @@
+{
+  "id": "mjttvivd-rrm3z3t",
+  "title": "agent-run:2025-12-31T09:42:53.257Z",
+  "text": "Prompt: Apply for AI jobs at Amazon",
+  "tags": [
+    "agent",
+    "run"
+  ],
+  "sensitive": false,
+  "createdAt": "2025-12-31T09:42:53.257Z",
+  "updatedAt": "2025-12-31T09:42:53.257Z",
+  "data": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers",
+        "reason": "planner-inserted-vision-blocked"
+      }
+    ]
+  }
+}

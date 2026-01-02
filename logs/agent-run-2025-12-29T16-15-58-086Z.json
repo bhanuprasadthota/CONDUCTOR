@@ -1,0 +1,12 @@
+{
+  "prompt": "book a room for me tonight at seaport resort and marina fair haven",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "awaitHuman",
+        "reason": "Please select the appropriate link for Seaport Resort and Marina Fair Haven"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "prompt": "Apply AI/ML jobs in tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "click",
+        "selector": "a[href*='AI-ML']"
+      }
+    ]
+  }
+}

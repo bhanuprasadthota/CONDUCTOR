@@ -1,0 +1,12 @@
+{
+  "prompt": "take me to all seasons inn ans suites bourne",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.allseasonsinnandsuites.com/"
+      }
+    ]
+  }
+}

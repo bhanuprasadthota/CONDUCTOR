@@ -1,0 +1,22 @@
+{
+  "prompt": "open tesla website",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "open tesla website"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "open tesla website"
+      }
+    ]
+  }
+}

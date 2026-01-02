@@ -1,0 +1,12 @@
+{
+  "prompt": "take me to dodge website",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.dodge.com/"
+      }
+    ]
+  }
+}

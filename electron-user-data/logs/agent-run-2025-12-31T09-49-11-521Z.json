@@ -1,0 +1,22 @@
+{
+  "prompt": "open the first job",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "awaitHuman",
+        "reason": "planner-inserted-vision-blocked"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "open the first job"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "open the first job"
+      }
+    ]
+  }
+}

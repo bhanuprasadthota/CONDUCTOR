@@ -1,0 +1,710 @@
+{
+  "url": "https://www.google.com/?zx=1767167969558&no_sw_cr=1",
+  "title": "Google",
+  "elements": [
+    {
+      "tag": "a",
+      "text": "About",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://about.google/?fg=1&utm_source=google-US&utm_medium=referral&utm_campaign=hp-header",
+      "x": 21,
+      "y": 16.75
+    },
+    {
+      "tag": "a",
+      "text": "Store",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2) > a:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": "https://store.google.com/US?utm_source=hp_header&utm_medium=google_ooo&utm_campaign=GS100042&hl=en-US",
+      "x": 78.265625,
+      "y": 16.75
+    },
+    {
+      "tag": "a",
+      "text": "Gmail",
+      "selector": "header#gb > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://mail.google.com/mail/&ogbl",
+      "x": 434.4140625,
+      "y": 16.25
+    },
+    {
+      "tag": "a",
+      "text": "Images",
+      "selector": "header#gb > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/imghp?hl=en&ogbl",
+      "x": 483.3671875,
+      "y": 16.25
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#gbwa > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/intl/en/about/products",
+      "x": 541,
+      "y": 8.25
+    },
+    {
+      "tag": "a",
+      "text": "Sign in",
+      "selector": "header#gb > div:nth-of-type(3) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://accounts.google.com/ServiceLogin?hl=en&passive=true&continue=https://www.google.com/&ec=futura_exp_og_so_72776762_e",
+      "x": 589,
+      "y": 8.25
+    },
+    {
+      "tag": "a",
+      "text": ".lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto;vertical-align:bottom}",
+      "selector": "div#LS8OJ > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/search?sca_esv=82701f0b502d8d71&q=New+Year%27s+Eve&oi=ddle&noiga=1&ct=389734199&hl=en&si=AMgyJEveiRpRWbYSNPkEPxCUbItHSvun4xkRgDDPLmrOjDx35IFjH7qD0j05Naj0jsBnWYNlvGTjOl6CcK3XWv_yccpCICjAjYEOomBmEUrMdQfv3PyVNtkue5LdPPi-q2fkZcBqXrZzusKpN6Mqpb7vryEw-GJflJmMc8l-Egph_aJOT8Li4zo%3D&sa=X&ved=0ahUKEwixsMjYreeRAxURKVkFHYs1J4UQPQgE",
+      "x": 154.5,
+      "y": 193.5
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "div#LS8OJ > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 529.5,
+      "y": 162
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_1 > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_1 > div:nth-of-type(1) > a:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_1 > div:nth-of-type(1) > a:nth-of-type(3)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_1 > div:nth-of-type(1) > a:nth-of-type(4)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_1 > div:nth-of-type(1) > a:nth-of-type(5)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "button",
+      "text": "",
+      "selector": "button#spchx",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "button",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > button:nth-of-type(1)",
+      "type": "button",
+      "name": null,
+      "href": null,
+      "x": 28,
+      "y": 244
+    },
+    {
+      "tag": "button",
+      "text": "Upload image",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(1) > button:nth-of-type(1)",
+      "type": "button",
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "button",
+      "text": "Upload file",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > ul:nth-of-type(1) > li:nth-of-type(2) > button:nth-of-type(1)",
+      "type": "button",
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "type": "file",
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(2)",
+      "type": "file",
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "button",
+      "text": ".O35uA{width:28px;height:28px}.tLrs7b{stroke-dasharray:58.9;stroke-dashoffset:58.9}.O35uA,.O35uA *{transform-origin:50% 50%}@keyframes rotate {from{transform:rotate(0deg)}to{transform:rotate(360deg)}}",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > button:nth-of-type(1)",
+      "type": "button",
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "textarea",
+      "text": "",
+      "selector": "textarea#APjFqb",
+      "type": null,
+      "name": "q",
+      "href": null,
+      "x": 71,
+      "y": 237
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(1) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 466.8828125,
+      "y": 250
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > div:nth-of-type(2) > div:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 506.8828125,
+      "y": 250
+    },
+    {
+      "tag": "button",
+      "text": ".plR5qb{align-self:center;background:inherit;border-radius:100px;cursor:pointer;flex-shrink:0;font-family:Google Sans,Roboto,Arial,sans-serif;font-optical-sizing:none;font-size:14px;font-weight:500;li",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(4) > button:nth-of-type(1)",
+      "type": "button",
+      "name": null,
+      "href": null,
+      "x": 554.8828125,
+      "y": 244
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "selector": "div#_4ddUafG7FJHS5NoPi-ucqQg_7 > span:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": ".U48fD{-webkit-tap-highlight-color:transparent;cursor:pointer;display:block;line-height:18px;text-overflow:ellipsis;white-space:nowrap;padding:16px;padding-top:0;margin-top:16px;position:relative}.TQc",
+      "selector": "li#YMXe > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": ".JCHpcb:hover,.LvqzR .JCHpcb{color:#1558d6;text-decoration:underline}.JCHpcb{color:#70757a;font:13px Arial,sans-serif;cursor:pointer;align-self:center}@media (hover:hover){.sbai{visibility:hidden}.sbh",
+      "selector": "li#YMXe > div:nth-of-type(1) > div:nth-of-type(3)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "div#fU0xAb > div:nth-of-type(1) > div:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "Delete",
+      "selector": "li#mitGyb > div:nth-of-type(1) > div:nth-of-type(3)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "div#fU0xAb > div:nth-of-type(1) > div:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(6) > center:nth-of-type(1) > input:nth-of-type(1)",
+      "type": "submit",
+      "name": "btnK",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(6) > center:nth-of-type(1) > input:nth-of-type(2)",
+      "type": "submit",
+      "name": "btnI",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "Report inappropriate predictions",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > center:nth-of-type(1) > input:nth-of-type(1)",
+      "type": "submit",
+      "name": "btnK",
+      "href": null,
+      "x": 198.984375,
+      "y": 317
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "input#gbqfbb",
+      "type": "submit",
+      "name": "btnI",
+      "href": null,
+      "x": 340.21875,
+      "y": 317
+    },
+    {
+      "tag": "div",
+      "text": "I'm Feeling CuriousI'm Feeling HungryI'm Feeling AdventurousI'm Feeling PlayfulI'm Feeling StellarI'm Feeling DoodleyI'm Feeling TrendyI'm Feeling ArtisticI'm Feeling Funny",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > center:nth-of-type(1) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "div#tophf > input:nth-of-type(1)",
+      "type": "hidden",
+      "name": "sca_esv",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "div#tophf > input:nth-of-type(2)",
+      "type": "hidden",
+      "name": "source",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "div#tophf > input:nth-of-type(3)",
+      "type": "hidden",
+      "name": "ei",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "div#tophf > input:nth-of-type(4)",
+      "type": "hidden",
+      "name": "iflsig",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "Look back on the top Search Trends",
+      "selector": "div#19054213 > div:nth-of-type(4) > div:nth-of-type(1) > promo-middle-slot:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 283.359375,
+      "y": 396
+    },
+    {
+      "tag": "a",
+      "text": "Advertising",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/intl/en_us/ads/?subid=ww-ww-et-g-awa-a-g_hpafoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpafooter&fg=1",
+      "x": 48.46875,
+      "y": 490.5
+    },
+    {
+      "tag": "a",
+      "text": "Business",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/services/?subid=ww-ww-et-g-awa-a-g_hpbfoot1_1!o2&utm_source=google.com&utm_medium=referral&utm_campaign=google_hpbfooter&fg=1",
+      "x": 148.8515625,
+      "y": 490.5
+    },
+    {
+      "tag": "a",
+      "text": "How Search works",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "type": null,
+      "name": null,
+      "href": "https://google.com/search/howsearchworks/?fg=1",
+      "x": 235.484375,
+      "y": 490.5
+    },
+    {
+      "tag": "a",
+      "text": "Applying AI towards science and the environment",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://ai.google/societal-impact/?utm_source=googlehpfooter&utm_medium=housepromos&utm_campaign=bottom-footer",
+      "x": 164.75,
+      "y": 443
+    },
+    {
+      "tag": "a",
+      "text": "Privacy",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://policies.google.com/privacy?hl=en&fg=1",
+      "x": 409.9140625,
+      "y": 490.5
+    },
+    {
+      "tag": "a",
+      "text": "Terms",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > a:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": "https://policies.google.com/terms?hl=en&fg=1",
+      "x": 485.1328125,
+      "y": 490.5
+    },
+    {
+      "tag": "div",
+      "text": "Settings",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 554.453125,
+      "y": 490.5
+    },
+    {
+      "tag": "a",
+      "text": "Search settings",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(2) > g-menu:nth-of-type(1) > g-menu-item:nth-of-type(1) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/preferences?hl=en&fg=1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "Advanced search",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(2) > g-menu:nth-of-type(1) > g-menu-item:nth-of-type(2) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/advanced_search?hl=en&fg=1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "Your data in Search",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(2) > g-menu:nth-of-type(1) > g-menu-item:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/history/privacyadvisor/search/unauth?utm_source=googlemenu&fg=1&cctld=com",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "Search history",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(2) > g-menu:nth-of-type(1) > g-menu-item:nth-of-type(4) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/history/optout?hl=en&fg=1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "a",
+      "text": "Search help",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > span:nth-of-type(1) > span:nth-of-type(1) > g-popup:nth-of-type(1) > div:nth-of-type(2) > g-menu:nth-of-type(1) > g-menu-item:nth-of-type(5) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://support.google.com/websearch/?p=ws_results_help&hl=en&fg=1",
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "textarea",
+      "text": "",
+      "selector": "html:nth-of-type(1) > body:nth-of-type(1) > textarea:nth-of-type(1)",
+      "type": null,
+      "name": "csi",
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "tag": "span",
+      "text": "",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > span:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 420,
+      "y": 26.890625
+    },
+    {
+      "tag": "a",
+      "text": "Facebook",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/?zx=1767167969558&no_sw_cr=1#",
+      "x": 232,
+      "y": 102.890625
+    },
+    {
+      "tag": "a",
+      "text": "WhatsApp",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/?zx=1767167969558&no_sw_cr=1#",
+      "x": 232,
+      "y": 143.6953125
+    },
+    {
+      "tag": "a",
+      "text": "X",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(3)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/?zx=1767167969558&no_sw_cr=1#",
+      "x": 232,
+      "y": 184.5
+    },
+    {
+      "tag": "a",
+      "text": "Email",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(1) > a:nth-of-type(4)",
+      "type": null,
+      "name": null,
+      "href": "https://www.google.com/?zx=1767167969558&no_sw_cr=1#",
+      "x": 232,
+      "y": 225.3046875
+    },
+    {
+      "tag": "div",
+      "text": "Click to copy link",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 232,
+      "y": 266.109375
+    },
+    {
+      "tag": "input",
+      "text": "",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > span:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1) > g-text-field:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)",
+      "type": "url",
+      "name": null,
+      "href": null,
+      "x": 235,
+      "y": 323.109375
+    },
+    {
+      "tag": "div",
+      "text": "",
+      "selector": "div#shdg > g-dialog:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(2)",
+      "type": null,
+      "name": null,
+      "href": null,
+      "x": 0,
+      "y": 394
+    }
+  ],
+  "forms": [
+    {
+      "name": "",
+      "action": "/search",
+      "method": "GET",
+      "inputs": [
+        {
+          "name": "",
+          "type": "file",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(1)"
+        },
+        {
+          "name": "",
+          "type": "file",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > input:nth-of-type(2)"
+        },
+        {
+          "name": "q",
+          "type": "textarea",
+          "selector": "textarea#APjFqb"
+        },
+        {
+          "name": "btnK",
+          "type": "submit",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(6) > center:nth-of-type(1) > input:nth-of-type(1)"
+        },
+        {
+          "name": "btnI",
+          "type": "submit",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > div:nth-of-type(6) > center:nth-of-type(1) > input:nth-of-type(2)"
+        },
+        {
+          "name": "btnK",
+          "type": "submit",
+          "selector": "html:nth-of-type(1) > body:nth-of-type(1) > div:nth-of-type(2) > div:nth-of-type(4) > form:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(1) > div:nth-of-type(3) > center:nth-of-type(1) > input:nth-of-type(1)"
+        },
+        {
+          "name": "btnI",
+          "type": "submit",
+          "selector": "input#gbqfbb"
+        },
+        {
+          "name": "sca_esv",
+          "type": "hidden",
+          "selector": "div#tophf > input:nth-of-type(1)"
+        },
+        {
+          "name": "source",
+          "type": "hidden",
+          "selector": "div#tophf > input:nth-of-type(2)"
+        },
+        {
+          "name": "ei",
+          "type": "hidden",
+          "selector": "div#tophf > input:nth-of-type(3)"
+        },
+        {
+          "name": "iflsig",
+          "type": "hidden",
+          "selector": "div#tophf > input:nth-of-type(4)"
+        }
+      ]
+    }
+  ]
+}

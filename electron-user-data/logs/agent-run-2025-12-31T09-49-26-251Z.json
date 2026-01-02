@@ -1,0 +1,21 @@
+{
+  "prompt": "no in the amazon",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.amazon.com/"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.amazon.com/",
+        "reason": "planner-inserted-vision-blocked"
+      }
+    ]
+  }
+}

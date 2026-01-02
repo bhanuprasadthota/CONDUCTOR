@@ -1,0 +1,24 @@
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason:semantic_drift sim=0.16 prompt="find AI jobs in tesla"
+planner_navigate_removed host=google.com targetHost=tesla.com stepIndex=0
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason:semantic_drift sim=0.1875 prompt="On the site https://www.tesla.com/careers, apply for AI/ML jobs at tesla"
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=tesla.com
+task_reset:true reason:semantic_drift sim=0.027777777777777776 prompt="book a room tonight at seaport resort and marina fair haven MA"
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=seaportinnandmarina.com
+task_reset:true reason:semantic_drift sim=0.043478260869565216 prompt="On the site https://seaportresort.com/, Apply for AI jobs at amazon"
+planner_navigate_removed host=seaportresort.com targetHost=amazon.jobs stepIndex=0
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=amazon.jobs
+task_reset:true reason:semantic_drift sim=0.06666666666666667 prompt="open the first job"
+plan_finished_without_progress prompt="open the first job" target=
+task_reset:true reason=domain_mismatch priorHost=google.com targetHost=amazon.com
+task_reset:true reason:semantic_drift sim=0.14285714285714285 prompt="On the site https://www.amazon.com/, Apply for AI jobs at amazon"
+planner_navigate_removed host=amazon.com targetHost=amazon.jobs stepIndex=0
+task_reset:true reason=domain_mismatch priorHost=amazon.com targetHost=amazon.jobs
+task_reset:true reason=domain_mismatch priorHost=amazon.jobs targetHost=amazon.com
+task_reset:true reason:semantic_drift sim=0.24242424242424243 prompt="On the site https://www.amazon.com/, apply for AI/ML jobs at tesla"
+plan_finished_without_progress prompt="On the site https://www.google.com/search?q=AI/ML%20jobs%20at%20tesla%20site:amazon.com, apply ai jobs at amazon. Current task phase: interacting; Last successful action: exec:navigate; confidence_loc" target=https://www.google.com/search?q=AI/ML%20jobs%20at%20tesla%20site:amazon.com

@@ -1,0 +1,16 @@
+{
+  "prompt": "book a room for tonight for 2 guests at seaport resort and marina fair haven",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://seaportresort.com/"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      }
+    ]
+  }
+}

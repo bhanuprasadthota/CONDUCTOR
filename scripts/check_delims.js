@@ -1,0 +1,1 @@
+const fs=require('fs');const s=fs.readFileSync('app/main/tools.ts','utf8'); console.log('/* count', (s.match(/\/\*/g)||[]).length, '*/ count', (s.match(/\*\//g)||[]).length); console.log("single quotes", (s.match(/'/g)||[]).length, 'double quotes', (s.match(/\"/g)||[]).length, 'backticks', (s.match(/`/g)||[]).length);

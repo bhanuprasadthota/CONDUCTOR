@@ -1,0 +1,19 @@
+{
+  "url": "https://www.tesla.com/careers",
+  "steps": [
+    {
+      "step": "navigate",
+      "url": "https://www.tesla.com/careers",
+      "ok": true
+    },
+    {
+      "step": "planned-selector-missing",
+      "selector": "a[href*='AI/ML']"
+    },
+    {
+      "step": "no-vision-candidate"
+    }
+  ],
+  "screenshot": "/Users/bhanuprasadthota/Desktop/conductor/logs/tesla-smoke-2025-12-31T06-15-10-469Z.png",
+  "ok": true
+}

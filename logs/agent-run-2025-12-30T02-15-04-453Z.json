@@ -1,0 +1,21 @@
+{
+  "prompt": "take me to tesla website to book Y model",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.google.com"
+      },
+      {
+        "action": "type",
+        "selector": "input[name='q']",
+        "text": "tesla website"
+      },
+      {
+        "action": "click",
+        "selector": "input[name='btnK']"
+      }
+    ]
+  }
+}

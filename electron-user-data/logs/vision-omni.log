@@ -1,0 +1,609 @@
+{
+  "ts": "2025-12-31T06:46:21.242Z",
+  "event": "vision-omni:targets",
+  "count": 55,
+  "top": [
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": ".lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto;vertical-align:bottom}",
+      "x": 342,
+      "y": 202,
+      "w": 375,
+      "h": 17,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 554,
+      "y": 186,
+      "w": 48,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": ".plR5qb{align-self:center;background:inherit;border-radius:100px;cursor:pointer;flex-shrink:0;font-family:Google Sans,Roboto,Arial,sans-serif;font-optical-sizing:none;font-size:14px;font-weight:500;li",
+      "x": 605,
+      "y": 262,
+      "w": 100,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 264,
+      "y": 335,
+      "w": 130,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 413,
+      "y": 335,
+      "w": 145,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "Look back on the top Search Trends",
+      "x": 387,
+      "y": 404,
+      "w": 207,
+      "h": 15,
+      "score": "0.600"
+    },
+    {
+      "text": "Advertising",
+      "x": 99,
+      "y": 514,
+      "w": 100,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "How Search works",
+      "x": 308,
+      "y": 514,
+      "w": 146,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T06:51:56.290Z",
+  "event": "vision-omni:targets",
+  "count": 55,
+  "top": [
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": ".lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto;vertical-align:bottom}",
+      "x": 342,
+      "y": 202,
+      "w": 375,
+      "h": 17,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 554,
+      "y": 186,
+      "w": 48,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": ".plR5qb{align-self:center;background:inherit;border-radius:100px;cursor:pointer;flex-shrink:0;font-family:Google Sans,Roboto,Arial,sans-serif;font-optical-sizing:none;font-size:14px;font-weight:500;li",
+      "x": 605,
+      "y": 262,
+      "w": 100,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 264,
+      "y": 335,
+      "w": 130,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 413,
+      "y": 335,
+      "w": 145,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "Look back on the top Search Trends",
+      "x": 387,
+      "y": 404,
+      "w": 207,
+      "h": 15,
+      "score": "0.600"
+    },
+    {
+      "text": "Advertising",
+      "x": 99,
+      "y": 514,
+      "w": 100,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "How Search works",
+      "x": 308,
+      "y": 514,
+      "w": 146,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T07:09:18.264Z",
+  "event": "vision-omni:targets",
+  "count": 55,
+  "top": [
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": ".lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto;vertical-align:bottom}",
+      "x": 342,
+      "y": 202,
+      "w": 375,
+      "h": 17,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 554,
+      "y": 186,
+      "w": 48,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": ".plR5qb{align-self:center;background:inherit;border-radius:100px;cursor:pointer;flex-shrink:0;font-family:Google Sans,Roboto,Arial,sans-serif;font-optical-sizing:none;font-size:14px;font-weight:500;li",
+      "x": 605,
+      "y": 262,
+      "w": 100,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 264,
+      "y": 335,
+      "w": 130,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 413,
+      "y": 335,
+      "w": 145,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "Look back on the top Search Trends",
+      "x": 387,
+      "y": 404,
+      "w": 207,
+      "h": 15,
+      "score": "0.600"
+    },
+    {
+      "text": "Advertising",
+      "x": 99,
+      "y": 514,
+      "w": 100,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "How Search works",
+      "x": 308,
+      "y": 514,
+      "w": 146,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T07:24:44.814Z",
+  "event": "vision-omni:targets",
+  "count": 55,
+  "top": [
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": ".lnXdpd{max-height:100%;max-width:100%;object-fit:contain;object-position:center bottom;width:auto;vertical-align:bottom}",
+      "x": 342,
+      "y": 202,
+      "w": 375,
+      "h": 17,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 554,
+      "y": 186,
+      "w": 48,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": ".plR5qb{align-self:center;background:inherit;border-radius:100px;cursor:pointer;flex-shrink:0;font-family:Google Sans,Roboto,Arial,sans-serif;font-optical-sizing:none;font-size:14px;font-weight:500;li",
+      "x": 605,
+      "y": 262,
+      "w": 100,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 264,
+      "y": 335,
+      "w": 130,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "",
+      "x": 413,
+      "y": 335,
+      "w": 145,
+      "h": 36,
+      "score": "0.600"
+    },
+    {
+      "text": "Look back on the top Search Trends",
+      "x": 387,
+      "y": 404,
+      "w": 207,
+      "h": 15,
+      "score": "0.600"
+    },
+    {
+      "text": "Advertising",
+      "x": 99,
+      "y": 514,
+      "w": 100,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "How Search works",
+      "x": 308,
+      "y": 514,
+      "w": 146,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T07:49:31.332Z",
+  "event": "vision-omni:targets",
+  "count": 25,
+  "top": [
+    {
+      "text": "Search settings",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Advanced search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Your data in Search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search history",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search help",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Applying AI towards science and the environment",
+      "x": 342,
+      "y": 467,
+      "w": 354,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": "Privacy",
+      "x": 448,
+      "y": 514,
+      "w": 75,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Terms",
+      "x": 520,
+      "y": 514,
+      "w": 69,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T07:58:54.146Z",
+  "event": "vision-omni:targets",
+  "count": 25,
+  "top": [
+    {
+      "text": "Search settings",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Advanced search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Your data in Search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search history",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search help",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Applying AI towards science and the environment",
+      "x": 342,
+      "y": 467,
+      "w": 354,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": "Privacy",
+      "x": 448,
+      "y": 514,
+      "w": 75,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Terms",
+      "x": 520,
+      "y": 514,
+      "w": 69,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}
+{
+  "ts": "2025-12-31T07:59:30.672Z",
+  "event": "vision-omni:targets",
+  "count": 25,
+  "top": [
+    {
+      "text": "Search settings",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Advanced search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Your data in Search",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search history",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Search help",
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0,
+      "score": "1.500"
+    },
+    {
+      "text": "Sign in",
+      "x": 632,
+      "y": 28,
+      "w": 85,
+      "h": 40,
+      "score": "0.600"
+    },
+    {
+      "text": "Business",
+      "x": 192,
+      "y": 514,
+      "w": 87,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Applying AI towards science and the environment",
+      "x": 342,
+      "y": 467,
+      "w": 354,
+      "h": 48,
+      "score": "0.600"
+    },
+    {
+      "text": "Privacy",
+      "x": 448,
+      "y": 514,
+      "w": 75,
+      "h": 47,
+      "score": "0.600"
+    },
+    {
+      "text": "Terms",
+      "x": 520,
+      "y": 514,
+      "w": 69,
+      "h": 47,
+      "score": "0.600"
+    }
+  ]
+}

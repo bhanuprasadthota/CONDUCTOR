@@ -1,0 +1,12 @@
+{
+  "prompt": "go to chatgpt",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.chatbot.com"
+      }
+    ]
+  }
+}

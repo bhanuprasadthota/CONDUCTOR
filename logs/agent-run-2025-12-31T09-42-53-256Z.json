@@ -1,0 +1,21 @@
+{
+  "prompt": "Apply for AI jobs at Amazon",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers",
+        "reason": "planner-inserted-vision-blocked"
+      }
+    ]
+  }
+}

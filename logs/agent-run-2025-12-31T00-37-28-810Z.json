@@ -1,0 +1,26 @@
+{
+  "prompt": "book a room tonight at seaport resort and marina fair haven",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://seaportresortandmarinafairhaven.com"
+      },
+      {
+        "action": "type",
+        "selector": "input[name='q']",
+        "text": "12/30/2025"
+      },
+      {
+        "action": "type",
+        "selector": "input[name='q']",
+        "text": " site:seaportresortandmarinafairhaven.com"
+      },
+      {
+        "action": "click",
+        "selector": "input[name='btnK']"
+      }
+    ]
+  }
+}

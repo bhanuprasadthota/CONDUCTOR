@@ -1,0 +1,16 @@
+{
+  "prompt": "today is the checkin date for 2 days",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://seaportresort.com/"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please proceed with setting the check-in date for 2 days"
+      }
+    ]
+  }
+}

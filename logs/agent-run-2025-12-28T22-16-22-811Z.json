@@ -1,0 +1,12 @@
+{
+  "prompt": "take me to tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com"
+      }
+    ]
+  }
+}

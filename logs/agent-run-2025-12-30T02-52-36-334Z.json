@@ -1,0 +1,21 @@
+{
+  "prompt": "book a room for tommorow at allseasons bourne MA",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.allseasons.com/bourne-ma"
+      },
+      {
+        "action": "click",
+        "selector": ".book-room-button"
+      },
+      {
+        "action": "type",
+        "selector": "#check-in-date",
+        "text": "12/30/2025"
+      }
+    ]
+  }
+}

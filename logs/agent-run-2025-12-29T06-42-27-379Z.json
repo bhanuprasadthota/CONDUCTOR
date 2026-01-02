@@ -1,0 +1,8 @@
+{
+  "prompt": "book a room for tonight at seaport resort and marina fair haven",
+  "res": {
+    "success": true,
+    "resumed": true,
+    "usedTask": "active-task"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "prompt": "apply for ai ml jobs at tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "click",
+        "selector": "input[name='search']",
+        "text": "ai ml jobs"
+      },
+      {
+        "action": "click",
+        "selector": "button[type='submit']",
+        "text": "Search"
+      },
+      {
+        "action": "click",
+        "selector": "a[href*='ai-ml']",
+        "text": "AI/ML Jobs"
+      },
+      {
+        "action": "click",
+        "selector": "a[href*='apply']",
+        "text": "Apply"
+      }
+    ]
+  }
+}

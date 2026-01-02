@@ -1,0 +1,24 @@
+{
+  "prompt": "whats the price of tesla Y model",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com"
+      },
+      {
+        "action": "click",
+        "selector": ".header-cta"
+      },
+      {
+        "action": "click",
+        "selector": ".model-y"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please inspect the price of Tesla Model Y"
+      }
+    ]
+  }
+}

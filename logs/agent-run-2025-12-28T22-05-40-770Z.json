@@ -1,0 +1,12 @@
+{
+  "prompt": "now click on view inventory",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "click",
+        "selector": "view inventory"
+      }
+    ]
+  }
+}

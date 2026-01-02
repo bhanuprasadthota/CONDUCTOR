@@ -1,0 +1,16 @@
+{
+  "prompt": "apply for AI/ML jobs at tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "tool",
+        "name": "dom-capture"
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      }
+    ]
+  }
+}

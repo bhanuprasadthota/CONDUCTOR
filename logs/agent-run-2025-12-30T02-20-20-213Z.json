@@ -1,0 +1,12 @@
+{
+  "prompt": "yes go and book",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "click",
+        "selector": "button.book-now"
+      }
+    ]
+  }
+}

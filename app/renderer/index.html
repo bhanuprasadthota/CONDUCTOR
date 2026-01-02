@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Conductor</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!--
+      Production Content Security Policy: keep this strict in packaged apps.
+      Note: Vite dev server/HMR often requires relaxed policies (e.g. unsafe-eval).
+      During development you can remove/relax this meta tag if HMR breaks.
+    -->
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com data:; img-src 'self' data:; connect-src 'self';">
+    <style>
+      /* Import Manrope in CSS fallback if link fails */
+      html, body, #root { height: 100%; margin: 0; }
+      body { -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; font-family: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- This loads your React app (main entry) -->
+    <script type="module" src="/main.tsx"></script>
+  </body>
+</html>

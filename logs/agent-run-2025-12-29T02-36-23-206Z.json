@@ -1,0 +1,20 @@
+{
+  "prompt": "show me the cheapest tesla in MA",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com"
+      },
+      {
+        "action": "click",
+        "selector": ".inventory-button"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please inspect the results"
+      }
+    ]
+  }
+}

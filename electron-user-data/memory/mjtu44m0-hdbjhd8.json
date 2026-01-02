@@ -1,0 +1,30 @@
+{
+  "id": "mjtu44m0-hdbjhd8",
+  "title": "agent-run:2025-12-31T09:49:34.680Z",
+  "text": "Prompt: Apply for AI jobs at amazon",
+  "tags": [
+    "agent",
+    "run"
+  ],
+  "sensitive": false,
+  "createdAt": "2025-12-31T09:49:34.680Z",
+  "updatedAt": "2025-12-31T09:49:34.680Z",
+  "data": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.amazon.jobs/en/"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.amazon.jobs/en/",
+        "reason": "planner-inserted-vision-blocked"
+      }
+    ]
+  }
+}

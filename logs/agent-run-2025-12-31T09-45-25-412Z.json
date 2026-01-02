@@ -1,0 +1,21 @@
+{
+  "prompt": "book a room tonight at seaport resort and marina fair haven MA",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.seaportinnandmarina.com/"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.seaportinnandmarina.com/",
+        "reason": "planner-inserted-vision-blocked"
+      }
+    ]
+  }
+}

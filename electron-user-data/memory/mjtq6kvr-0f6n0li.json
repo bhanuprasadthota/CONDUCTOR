@@ -1,0 +1,24 @@
+{
+  "id": "mjtq6kvr-0f6n0li",
+  "title": "agent-run:2025-12-31T07:59:30.614Z",
+  "text": "Prompt: apply for AI/ML jobs at tesla",
+  "tags": [
+    "agent",
+    "run"
+  ],
+  "sensitive": false,
+  "createdAt": "2025-12-31T07:59:30.615Z",
+  "updatedAt": "2025-12-31T07:59:30.615Z",
+  "data": {
+    "success": true,
+    "plan": [
+      {
+        "action": "click",
+        "selector": "a[href*='AI-ML']"
+      },
+      {
+        "action": "wait_for_navigation"
+      }
+    ]
+  }
+}

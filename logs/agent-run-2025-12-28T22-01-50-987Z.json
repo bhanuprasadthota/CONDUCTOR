@@ -1,0 +1,12 @@
+{
+  "prompt": "take me to kia website",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.kia.com"
+      }
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "prompt": "book a room for tonight at all seasons bourne",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.allseasonsbourne.com"
+      },
+      {
+        "action": "click",
+        "selector": ".book-now-button"
+      },
+      {
+        "action": "wait",
+        "ms": 2000
+      },
+      {
+        "action": "type",
+        "selector": "#checkin-date",
+        "text": "tonight"
+      },
+      {
+        "action": "click",
+        "selector": ".search-button"
+      },
+      {
+        "action": "awaitHuman",
+        "reason": "Please select the room and complete the booking process"
+      }
+    ]
+  }
+}

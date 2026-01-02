@@ -1,0 +1,30 @@
+{
+  "prompt": "find AI jobs in tesla",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "wait",
+        "ms": 900
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "find AI jobs in tesla"
+      },
+      {
+        "action": "tool",
+        "name": "form-grounding",
+        "goal": "find AI jobs in tesla"
+      },
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      }
+    ]
+  }
+}

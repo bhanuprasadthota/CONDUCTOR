@@ -1,0 +1,16 @@
+{
+  "prompt": "search and apply",
+  "res": {
+    "success": true,
+    "plan": [
+      {
+        "action": "navigate",
+        "url": "https://www.tesla.com/careers"
+      },
+      {
+        "action": "click",
+        "selector": ".search-icon"
+      }
+    ]
+  }
+}
