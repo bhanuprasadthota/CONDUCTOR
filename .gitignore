@@ -1,24 +1,28 @@
+# Node
 node_modules/
-dist/
-.playwright/
-storage/sessions
-storage/profiles
-
-# local env file
-.env
-
-# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
-pnpm-debug.log*
 
-# Lock files
-package-lock.json
-pnpm-lock.yaml
+# Logs
+logs/
+*.log
 
-# VSCode
-.vscode/
+# Electron
+electron-user-data/
+*.sqlite
+*.db
 
-# macOS
+# Build
+dist/
+out/
+
+# OS
 .DS_Store
+
+# Env
+.env
+.env.*
+
+storage/
+
