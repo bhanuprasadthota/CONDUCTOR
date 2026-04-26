@@ -1,7 +1,0 @@
-{
-  "prompt": "apply for AI/ML jobs at tesla",
-  "result": {
-    "success": false,
-    "error": "Error: Error invoking remote method 'agent:plan-and-run': Error: No handler registered for 'agent:plan-and-run'"
-  }
-}

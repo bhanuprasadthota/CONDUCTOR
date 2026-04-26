@@ -1,63 +1,74 @@
 # Conductor
 
-Conductor is a desktop automation and orchestration platform built with Electron and Node.js.  
-It is designed to coordinate agents, workflows, and local state in a controlled, extensible environment.
+Desktop automation and agent orchestration platform built with Electron and TypeScript. Conductor coordinates AI agents, workflows, and local state in a controlled, extensible desktop environment — powered by LangChain, OpenAI, and Playwright.
 
 ---
 
-## ✨ Features
+## Features
 
-- Electron-based desktop application
-- Agent-driven task orchestration
+- Electron-based desktop application with React UI
+- AI agent orchestration via LangChain
+- Browser automation with Playwright
 - Local session and profile management (runtime only)
 - Modular architecture for scripts, tools, and shared logic
-- Designed for automation, experimentation, and extensibility
+- TypeScript throughout — type-safe from renderer to main process
 
 ---
 
-## 🏗️ Tech Stack
+## Tech Stack
 
-- Electron
-- Node.js
-- TypeScript
-- Vite
-- JavaScript / JSON
-- Local filesystem storage (runtime only)
+| Layer | Tools |
+|-------|-------|
+| Desktop shell | Electron |
+| UI | React 18, Vite |
+| Language | TypeScript |
+| AI / Agents | LangChain, OpenAI API |
+| Browser automation | Playwright |
+| Build | tsc, Vite |
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
+```
 conductor/
-├── app/ # Electron app & UI layer
-├── agent/ # Agent logic and orchestration
-├── scripts/ # Automation scripts
-├── tools/ # Helper utilities
-├── shared/ # Shared types and utilities
-├── storage/ # Runtime-only data (ignored by git)
-├── dist/ # Build output (generated)
-└── README.md
-
+├── app/
+│   ├── main/        # Electron main process
+│   ├── renderer/    # React frontend
+│   └── preload.ts   # Electron preload bridge
+├── agent/           # Agent logic and orchestration
+├── scripts/         # Automation scripts
+├── shared/          # Shared types and utilities
+└── vite.config.ts
+```
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
-- Node.js (v18+ recommended)
+
+- Node.js v18+
 - npm
 
-### Install dependencies
+### Install and run
+
 ```bash
+git clone https://github.com/bhanuprasadthota/conductor.git
+cd conductor
 npm install
+npm run dev
+```
 
+### Build
 
-
-### Add it:
 ```bash
-nano README.md
-# paste → save
-git add README.md
-git commit -m "Add project README"
-git push
+npm run build
+npm start
+```
 
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE) for details.

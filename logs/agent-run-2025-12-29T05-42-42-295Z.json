@@ -1,8 +1,0 @@
-{
-  "prompt": "2 guests and a king size room",
-  "res": {
-    "success": true,
-    "resumed": true,
-    "usedTask": "active-task"
-  }
-}

@@ -1,7 +1,0 @@
-{
-  "prompt": "take me to google LLM",
-  "res": {
-    "success": true,
-    "plan": []
-  }
-}
